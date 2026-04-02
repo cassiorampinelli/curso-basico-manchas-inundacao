@@ -4,7 +4,7 @@ title: "Syllabus - Curso Prático de Geração de Manchas de Inundação"
 
 # Curso Prático de Geração de Manchas de Inundação
 
-**Instrutor**: [Seu Nome](mailto:seu@email.com) | [LinkedIn](https://linkedin.com/in/seunome) | [GitHub](https://github.com/seunome)
+**Instrutor**: [Cássio Rampinelli PhD](mailto:cassiorampinelli@gmail.com.com) | [LinkedIn](https://linkedin.com/in/seunome) | [GitHub](https://github.com/seunome)
 
 Curso prático de **4 dias** com **R/RStudio**, **QGIS** e **HEC-RAS** para gerar manchas de inundação. Cada módulo tem **passo a passo**, exercícios e dados reais.
 
