@@ -1,0 +1,17 @@
+  project:
+    type: website
+    output-dir: docs
+
+  website:
+    title: "Curso Prático: Geração de Manchas de Inundação"
+    navbar:
+      left:
+        - href: ementa.qmd
+          text: Ementa
+        - href: setup.qmd
+          text: Setup
+
+  format:
+    html:
+      theme: cosmo
+      toc: true

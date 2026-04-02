@@ -1,0 +1,22 @@
+---
+title: "Setup Pré-Curso"
+---
+
+# Setup
+
+## Instalação de Software
+
+1. **R e RStudio**:
+   - R: [cran.r-project.org](https://cran.r-project.org).
+   - RStudio: [posit.co/download](https://posit.co/download/rstudio-desktop).
+   - Pacotes R: `install.packages(c("sf", "terra", "ggplot2", "dplyr"))`.
+
+2. **QGIS** (versão LTR): [qgis.org](https://qgis.org).
+
+3. **HEC-RAS** (6.5+): [hec.usace.army.mil](https://www.hec.usace.army.mil/software/hec-ras).
+
+## Dados e Teste
+- Baixe [dataset exemplo](dados.zip).
+- Teste: No RStudio rode `library(sf); st_read("dados/dem.shp")`. Abra DEM no QGIS. Crie projeto vazio no HEC-RAS.
+
+Pronto para o curso!

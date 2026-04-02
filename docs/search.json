@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "curso-basico-manchas-inundacao",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2\n\n\ny"
+  },
+  {
+    "objectID": "setup.html",
+    "href": "setup.html",
+    "title": "Setup Pré-Curso",
+    "section": "",
+    "text": "R e RStudio:\n\nR: cran.r-project.org.\nRStudio: posit.co/download.\nPacotes R: install.packages(c(\"sf\", \"terra\", \"ggplot2\", \"dplyr\")).\n\nQGIS (versão LTR): qgis.org.\nHEC-RAS (6.5+): hec.usace.army.mil.\n\n\n\n\n\nBaixe dataset exemplo.\nTeste: No RStudio rode library(sf); st_read(\"dados/dem.shp\"). Abra DEM no QGIS. Crie projeto vazio no HEC-RAS.\n\nPronto para o curso!"
+  },
+  {
+    "objectID": "setup.html#instalação-de-software",
+    "href": "setup.html#instalação-de-software",
+    "title": "Setup Pré-Curso",
+    "section": "",
+    "text": "R e RStudio:\n\nR: cran.r-project.org.\nRStudio: posit.co/download.\nPacotes R: install.packages(c(\"sf\", \"terra\", \"ggplot2\", \"dplyr\")).\n\nQGIS (versão LTR): qgis.org.\nHEC-RAS (6.5+): hec.usace.army.mil."
+  },
+  {
+    "objectID": "setup.html#dados-e-teste",
+    "href": "setup.html#dados-e-teste",
+    "title": "Setup Pré-Curso",
+    "section": "",
+    "text": "Baixe dataset exemplo.\nTeste: No RStudio rode library(sf); st_read(\"dados/dem.shp\"). Abra DEM no QGIS. Crie projeto vazio no HEC-RAS.\n\nPronto para o curso!"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "ementa.html",
+    "href": "ementa.html",
+    "title": "Syllabus - Curso Prático de Geração de Manchas de Inundação",
+    "section": "",
+    "text": "Instrutor: Seu Nome | LinkedIn | GitHub\nCurso prático de 4 dias com R/RStudio, QGIS e HEC-RAS para gerar manchas de inundação. Cada módulo tem passo a passo, exercícios e dados reais.\n\n\nClique no link Setup no menu superior e siga as instruções antes do curso. Reserve 2-3 horas para instalar R/RStudio, QGIS, HEC-RAS, baixar dados e testar.\n\nInstale R (cran.r-project.org) e RStudio (posit.co/download/rstudio-desktop).\nInstale QGIS (qgis.org, versão LTR).\nInstale HEC-RAS (hec.usace.army.mil/software/hec-ras, 6.5+).\nBaixe dados de exemplo: dados.zip.\nLeitura obrigatória: Guia rápido.\nTeste: Abra RStudio, QGIS e HEC-RAS com dados de exemplo.\n\nSem tempo para troubleshooting no curso. Email para ajuda.\n\n\n\n\n\nProcessamento de DEM no QGIS e R/RStudio para modelagem.\nObjetivos de Aprendizado - Importar/limpar DEM no QGIS e R. - Gerar curvas de nível e perfis. - Validar topografia. - Exportar para HEC-RAS.\n\n\n\nCálculo de vazões no R/RStudio com métodos probabilísticos.\nObjetivos de Aprendizado - Método racional e Muskingum em R. - Hidrogramas de pluviometria. - Vazões para T=10/50/100 anos. - Integração com topografia.\n\n\n\nModelo 1D/2D no HEC-RAS, com preparação em QGIS/R.\nObjetivos de Aprendizado - Seções transversais e geometria. - Calibração com dados históricos. - Simulações unsteady flow. - Análise de perfis/velocidades.\n\n\n\nPós-processamento em QGIS, R/RStudio e HEC-RAS.\nObjetivos de Aprendizado - Extrair manchas de inundação. - Raster/vetor em QGIS e R. - Mapas temáticos (profundidade/velocidade). - Validação e relatório.\nLicença: CC BY-NC-SA 4.0."
+  },
+  {
+    "objectID": "ementa.html#setup",
+    "href": "ementa.html#setup",
+    "title": "Syllabus - Curso Prático de Geração de Manchas de Inundação",
+    "section": "",
+    "text": "Clique no link Setup no menu superior e siga as instruções antes do curso. Reserve 2-3 horas para instalar R/RStudio, QGIS, HEC-RAS, baixar dados e testar.\n\nInstale R (cran.r-project.org) e RStudio (posit.co/download/rstudio-desktop).\nInstale QGIS (qgis.org, versão LTR).\nInstale HEC-RAS (hec.usace.army.mil/software/hec-ras, 6.5+).\nBaixe dados de exemplo: dados.zip.\nLeitura obrigatória: Guia rápido.\nTeste: Abra RStudio, QGIS e HEC-RAS com dados de exemplo.\n\nSem tempo para troubleshooting no curso. Email para ajuda."
+  },
+  {
+    "objectID": "ementa.html#cronograma-do-curso",
+    "href": "ementa.html#cronograma-do-curso",
+    "title": "Syllabus - Curso Prático de Geração de Manchas de Inundação",
+    "section": "",
+    "text": "Processamento de DEM no QGIS e R/RStudio para modelagem.\nObjetivos de Aprendizado - Importar/limpar DEM no QGIS e R. - Gerar curvas de nível e perfis. - Validar topografia. - Exportar para HEC-RAS.\n\n\n\nCálculo de vazões no R/RStudio com métodos probabilísticos.\nObjetivos de Aprendizado - Método racional e Muskingum em R. - Hidrogramas de pluviometria. - Vazões para T=10/50/100 anos. - Integração com topografia.\n\n\n\nModelo 1D/2D no HEC-RAS, com preparação em QGIS/R.\nObjetivos de Aprendizado - Seções transversais e geometria. - Calibração com dados históricos. - Simulações unsteady flow. - Análise de perfis/velocidades.\n\n\n\nPós-processamento em QGIS, R/RStudio e HEC-RAS.\nObjetivos de Aprendizado - Extrair manchas de inundação. - Raster/vetor em QGIS e R. - Mapas temáticos (profundidade/velocidade). - Validação e relatório.\nLicença: CC BY-NC-SA 4.0."
+  }
+]
